@@ -1,9 +1,5 @@
 # Bruce–Vincent revisited
 
-**The corrected Bruce–Vincent experiment as a determination method of electrolyte diffusion resistance: current and temperature limits in Li|Li cells**
-
-Code and data accompanying the final manuscript by Marcin Kwidziński (Tangram Battery Sp. z o.o., Pruszków, Poland). The repository contains the code, benchmark data and figures needed to reproduce the published results.
-
 ## Overview
 
 The Bruce–Vincent (BV) steady-state current fraction is often interpreted as the lithium transference number, although that interpretation is not appropriate for concentrated electrolytes. This repository accompanies a study that uses the *corrected* current fraction, together with the electrolyte ohmic resistance, to obtain the linear-response electrolyte diffusion resistance of a symmetric Li|Li cell, and then asks how far the current can be increased before that constant-resistance approximation breaks down.
